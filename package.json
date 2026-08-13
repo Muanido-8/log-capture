@@ -1,0 +1,26 @@
+{
+    "name": "log-capture",
+    "version": "1.0.0",
+    "description": "Intercept console methods",
+    "scripts": {
+        "build": "tsc",
+        "test": "vitest run",
+        "dev": "vitest",
+        "ci": "pnpm build"
+    },
+    "keywords": [],
+    "author": {
+        "name": "Evaristo Muanido",
+        "url": "https://git here"
+    },
+    "license": "MIT",
+    "packageManager": "pnpm@10.17.1",
+    "devDependencies": {
+        "tsup": "^8.5.1",
+        "typescript": "^7.0.2",
+        "vitest": "^4.1.10"
+    },
+    "files": ["dist"],
+    "type": "module",
+    "main": "dist/index.js"
+}
